@@ -59,7 +59,7 @@ StudySphere-AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/StudySphere-AI.git
+git clone https://github.com/shuklakanak0514-byte/StudySphere-AI.git
 ```
 
 ### 2. Open the Project Folder
